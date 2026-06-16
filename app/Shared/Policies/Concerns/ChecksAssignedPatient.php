@@ -2,13 +2,14 @@
 
 namespace App\Shared\Policies\Concerns;
 
+use App\Domains\IdentityAccess\Models\User;
+use App\Domains\Therapists\Services\TherapistAssignmentQueryService;
+
 trait ChecksAssignedPatient
 {
-    /**
-     * Assignment validation will be implemented when the Therapists domain is built.
-     */
-    protected function isAssignedToPatient(int $patientId): bool
+    protected function isAssignedToPatient(User $user, int $patientProfileId): bool
     {
-        return false;
+        return app(TherapistAssignmentQueryService::class)
+            ->isUserAssignedToPatient($user, $patientProfileId);
     }
 }

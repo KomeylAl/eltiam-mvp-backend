@@ -16,4 +16,9 @@ return [
         'trial_plan_name' => 'Trial',
     ],
 
+    'therapist' => [
+        'avatar_disk' => env('ELTIAM_THERAPIST_AVATAR_DISK', 'public'),
+        'avatar_max_kb' => (int) env('ELTIAM_THERAPIST_AVATAR_MAX_KB', 2048),
+    ],
+
 ];
