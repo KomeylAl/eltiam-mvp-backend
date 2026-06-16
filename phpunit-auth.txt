@@ -1,0 +1,119 @@
+
+Fatal error: Cannot redeclare class PHPUnit\Runner\Filter\NameFilterIterator (previously declared in E:\Web Design\laravel\eltiam-mvp-backend\vendor\phpunit\phpunit\src\Runner\Filter\NameFilterIterator.php:27) in E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\overrides\Runner\Filter\NameFilterIterator.php on line 63
+php : PHP Fatal error:  Cannot redeclare class PHPUnit\Runner\Filter\NameFilterIterator (previously declared in E:\Web 
+Design\laravel\eltiam-mvp-backend\vendor\phpunit\phpunit\src\Runner\Filter\NameFilterIterator.php:27) in E:\Web 
+Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\overrides\Runner\Filter\NameFilterIterator.php on line 63
+At C:\Users\Ravis\AppData\Local\Temp\ps-script-4ec2a455-3cc9-4056-b0f9-c8072a437ef6.ps1:135 char:48
++ ... p-backend"; php vendor/phpunit/phpunit/phpunit tests/Feature/Domains/ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PHP Fatal error....php on line 63:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+Fatal error: Uncaught Exception: A dependency with the name `Pest\Plugins\Tia\Contracts\State` cannot be resolved. in E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Exceptions\ShouldNotHappen.php:37
+Stack trace:
+#0 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(104): Pest\Exceptions\ShouldNotHappen::fromMessage('A dependency wi...')
+#1 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(45): Pest\Support\Container->build('Pest\\Plugins\\Ti...')
+#2 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(93): Pest\Support\Container->get('Pest\\Plugins\\Ti...')
+#3 [internal function]: Pest\Support\Container->{closure:Pest\Support\Container::build():80}(Object(ReflectionParameter))
+#4 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(79): array_map(Object(Closure), Array)
+#5 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(45): Pest\Support\Container->build('Pest\\Plugins\\Ti...')
+#6 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest-plugin\src\Loader.php(98): Pest\Support\Container->get('Pest\\Plugins\\Ti...')
+#7 [internal function]: Pest\Plugin\Loader::{closure:Pest\Plugin\Loader::getPluginInstances():96}('Pest\\Plugins\\Ti...')
+#8 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest-plugin\src\Loader.php(95): array_map(Object(Closure), Array)
+#9 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest-plugin\src\Loader.php(39): Pest\Plugin\Loader::getPluginInstances()
+#10 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Plugins\Actions\CallsTerminable.php(22): Pest\Plugin\Loader::getPlugins('Pest\\Contracts\\...')
+#11 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Kernel.php(155): Pest\Plugins\Actions\CallsTerminable::execute()
+#12 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Kernel.php(163): Pest\Kernel->terminate()
+#13 [internal function]: Pest\Kernel->shutdown()
+#14 {main}
+
+Next Pest\Exceptions\ShouldNotHappen: This should not happen - please create an new issue here: https://github.com/pestphp/pest/issues
+
+  Issue: A dependency with the name `Pest\Plugins\Tia\Contracts\State` cannot be resolved.
+  PHP version: 8.4.22
+  Operating system: WINNT in E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Exceptions\ShouldNotHappen.php:37
+Stack trace:
+#0 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(104): Pest\Exceptions\ShouldNotHappen::fromMessage('A dependency wi...')
+#1 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(45): Pest\Support\Container->build('Pest\\Plugins\\Ti...')
+#2 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(93): Pest\Support\Container->get('Pest\\Plugins\\Ti...')
+#3 [internal function]: Pest\Support\Container->{closure:Pest\Support\Container::build():80}(Object(ReflectionParameter))
+#4 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(79): array_map(Object(Closure), Array)
+#5 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(45): Pest\Support\Container->build('Pest\\Plugins\\Ti...')
+#6 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest-plugin\src\Loader.php(98): Pest\Support\Container->get('Pest\\Plugins\\Ti...')
+#7 [internal function]: Pest\Plugin\Loader::{closure:Pest\Plugin\Loader::getPluginInstances():96}('Pest\\Plugins\\Ti...')
+#8 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest-plugin\src\Loader.php(95): array_map(Object(Closure), Array)
+#9 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest-plugin\src\Loader.php(39): Pest\Plugin\Loader::getPluginInstances()
+#10 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Plugins\Actions\CallsTerminable.php(22): Pest\Plugin\Loader::getPlugins('Pest\\Contracts\\...')
+#11 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Kernel.php(155): Pest\Plugins\Actions\CallsTerminable::execute()
+#12 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Kernel.php(163): Pest\Kernel->terminate()
+#13 [internal function]: Pest\Kernel->shutdown()
+#14 {main}
+  thrown in E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Exceptions\ShouldNotHappen.php on line 37
+PHP Fatal error:  Uncaught Exception: A dependency with the name `Pest\Plugins\Tia\Contracts\State` cannot be 
+resolved. in E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Exceptions\ShouldNotHappen.php:37
+Stack trace:
+#0 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(104): 
+Pest\Exceptions\ShouldNotHappen::fromMessage('A dependency wi...')
+#1 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(45): 
+Pest\Support\Container->build('Pest\\Plugins\\Ti...')
+#2 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(93): 
+Pest\Support\Container->get('Pest\\Plugins\\Ti...')
+#3 [internal function]: 
+Pest\Support\Container->{closure:Pest\Support\Container::build():80}(Object(ReflectionParameter))
+#4 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(79): 
+array_map(Object(Closure), Array)
+#5 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(45): 
+Pest\Support\Container->build('Pest\\Plugins\\Ti...')
+#6 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest-plugin\src\Loader.php(98): 
+Pest\Support\Container->get('Pest\\Plugins\\Ti...')
+#7 [internal function]: 
+Pest\Plugin\Loader::{closure:Pest\Plugin\Loader::getPluginInstances():96}('Pest\\Plugins\\Ti...')
+#8 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest-plugin\src\Loader.php(95): array_map(Object(Closure), 
+Array)
+#9 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest-plugin\src\Loader.php(39): 
+Pest\Plugin\Loader::getPluginInstances()
+#10 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Plugins\Actions\CallsTerminable.php(22): 
+Pest\Plugin\Loader::getPlugins('Pest\\Contracts\\...')
+#11 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Kernel.php(155): 
+Pest\Plugins\Actions\CallsTerminable::execute()
+#12 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Kernel.php(163): Pest\Kernel->terminate()
+#13 [internal function]: Pest\Kernel->shutdown()
+#14 {main}
+
+Next Pest\Exceptions\ShouldNotHappen: This should not happen - please create an new issue here: 
+https://github.com/pestphp/pest/issues
+
+  Issue: A dependency with the name `Pest\Plugins\Tia\Contracts\State` cannot be resolved.
+  PHP version: 8.4.22
+  Operating system: WINNT in E:\Web 
+Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Exceptions\ShouldNotHappen.php:37
+Stack trace:
+#0 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(104): 
+Pest\Exceptions\ShouldNotHappen::fromMessage('A dependency wi...')
+#1 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(45): 
+Pest\Support\Container->build('Pest\\Plugins\\Ti...')
+#2 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(93): 
+Pest\Support\Container->get('Pest\\Plugins\\Ti...')
+#3 [internal function]: 
+Pest\Support\Container->{closure:Pest\Support\Container::build():80}(Object(ReflectionParameter))
+#4 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(79): 
+array_map(Object(Closure), Array)
+#5 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\Container.php(45): 
+Pest\Support\Container->build('Pest\\Plugins\\Ti...')
+#6 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest-plugin\src\Loader.php(98): 
+Pest\Support\Container->get('Pest\\Plugins\\Ti...')
+#7 [internal function]: 
+Pest\Plugin\Loader::{closure:Pest\Plugin\Loader::getPluginInstances():96}('Pest\\Plugins\\Ti...')
+#8 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest-plugin\src\Loader.php(95): array_map(Object(Closure), 
+Array)
+#9 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest-plugin\src\Loader.php(39): 
+Pest\Plugin\Loader::getPluginInstances()
+#10 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Plugins\Actions\CallsTerminable.php(22): 
+Pest\Plugin\Loader::getPlugins('Pest\\Contracts\\...')
+#11 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Kernel.php(155): 
+Pest\Plugins\Actions\CallsTerminable::execute()
+#12 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Kernel.php(163): Pest\Kernel->terminate()
+#13 [internal function]: Pest\Kernel->shutdown()
+#14 {main}
+  thrown in E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Exceptions\ShouldNotHappen.php on line 37

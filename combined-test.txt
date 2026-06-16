@@ -1,0 +1,8 @@
+﻿
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\Domains\IdentityAccess\AuthTest[39m
+  [32;1mΓ£ô[39;22m[90m [39m[90mit allows a user to login with valid credentials[39m[90m                                                            [39m [90m0.40s[39m  
+  [32;1mΓ£ô[39;22m[90m [39m[90mit rejects login for invalid credentials[39m[90m                                                                    [39m [90m0.04s[39m  
+  [32;1mΓ£ô[39;22m[90m [39m[90mit rejects login for inactive users[39m[90m                                                                         [39m [90m0.04s[39m  
+  [32;1mΓ£ô[39;22m[90m [39m[90mit allows an authenticated user to logout[39m[90m                                                                   [39m [90m0.04s[39m  
+  [32;1mΓ£ô[39;22m[90m [39m[90mit returns the authenticated profile via me endpoint[39m[90m                                                        [39m [90m0.05s[39m  
+  [32;1mΓ£ô[39;22m[90m [39m[90mit requires authentication for protected routes[39m[90m                                                             [39m [90m0.03s[39m  

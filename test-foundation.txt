@@ -1,0 +1,12 @@
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Unit\Architecture\FoundationTest[39m
+  [32;1m???[39;22m[90m [39m[90mit defines abstract foundation classes[39m[90m                                                                      [39m [90m0.18s[39m  
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\Architecture\FoundationTest[39m
+  [32;1m???[39;22m[90m [39m[90mit exposes the api health endpoint[39m[90m                                                                          [39m [90m0.15s[39m  
+  [32;1m???[39;22m[90m [39m[90mit registers all domain service providers[39m[90m                                                                   [39m [90m0.09s[39m  
+  [32;1m???[39;22m[90m [39m[90mit binds organization context as a singleton[39m[90m                                                                [39m [90m0.02s[39m  
+
+  [90mTests:[39m    [32;1m4 passed[39;22m[90m (18 assertions)[39m
+  [90mDuration:[39m [39m0.62s[39m
+

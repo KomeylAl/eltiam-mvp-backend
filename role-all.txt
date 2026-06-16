@@ -1,0 +1,12 @@
+
+  [30;42;1m PASS [39;49;22m[39m Tests\Feature\Domains\IdentityAccess\RoleTest[39m
+  [32;1m???[39;22m[90m [39m[90mit lists roles for authorized users[39m[90m                                                                         [39m [90m0.41s[39m  
+  [32;1m???[39;22m[90m [39m[90mit creates a role with permissions[39m[90m                                                                          [39m [90m0.06s[39m  
+  [32;1m???[39;22m[90m [39m[90mit updates role permissions[39m[90m                                                                                 [39m [90m0.05s[39m  
+  [32;1m???[39;22m[90m [39m[90mit deletes a custom role[39m[90m                                                                                    [39m [90m0.04s[39m  
+  [32;1m???[39;22m[90m [39m[90mit prevents deleting system roles[39m[90m                                                                           [39m [90m0.04s[39m  
+  [32;1m???[39;22m[90m [39m[90mit forbids role management without permission[39m[90m                                                               [39m [90m0.05s[39m  
+
+  [90mTests:[39m    [32;1m6 passed[39;22m[90m (16 assertions)[39m
+  [90mDuration:[39m [39m0.84s[39m
+

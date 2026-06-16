@@ -1,0 +1,99 @@
+
+  [39;41;1m FAIL [39;49;22m[39m Tests\Feature\Domains\IdentityAccess\RoleTest[39m
+  [31;1m???[39;22m[90m [39m[90mit lists roles for authorized users[39m[90m                                                                         [39m [90m0.40s[39m  
+  [31m????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????[39m  
+  [41;1m FAILED [49;22m [1mTests\Feature\Domains\IdentityAccess\RoleTest[22m [90m>[39m it lists roles for authorized users                          
+[39;1m  Expected response status code [200] but received 500.
+Failed asserting that 500 is identical to 200.
+
+The following exception occurred during the last request:
+
+Error: Call to undefined method App\Domains\IdentityAccess\Http\Controllers\RoleController::authorize() in E:\Web Design\laravel\eltiam-mvp-backend\app\Domains\IdentityAccess\Http\Controllers\RoleController.php:23
+Stack trace:
+#0 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Routing\ControllerDispatcher.php(46): App\Domains\IdentityAccess\Http\Controllers\RoleController->index(Object(Illuminate\Http\Request))
+#1 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Routing\Route.php(275): Illuminate\Routing\ControllerDispatcher->dispatch(Object(Illuminate\Routing\Route), Object(App\Domains\IdentityAccess\Http\Controllers\RoleController), 'index')
+#2 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Routing\Route.php(215): Illuminate\Routing\Route->runController()
+#3 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(822): Illuminate\Routing\Route->run()
+#4 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Routing\Router->{closure:Illuminate\Routing\Router::runRouteWithinStack():821}(Object(Illuminate\Http\Request))
+#5 E:\Web Design\laravel\eltiam-mvp-backend\app\Shared\Middleware\EnsureOrganizationContext.php(34): Illuminate\Pipeline\Pipeline->{closure:Illuminate\Pipeline\Pipeline::prepareDestination():178}(Object(Illuminate\Http\Request))
+#6 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): App\Shared\Middleware\EnsureOrganizationContext->handle(Object(Illuminate\Http\Request), Object(Closure))
+#7 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Routing\Middleware\SubstituteBindings.php(52): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}(Object(Illuminate\Http\Request))
+#8 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Routing\Middleware\SubstituteBindings->handle(Object(Illuminate\Http\Request), Object(Closure))
+#9 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Auth\Middleware\Authenticate.php(63): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}(Object(Illuminate\Http\Request))
+#10 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Auth\Middleware\Authenticate->handle(Object(Illuminate\Http\Request), Object(Closure), 'sanctum')
+#11 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\sanctum\src\Http\Middleware\EnsureFrontendRequestsAreStateful.php(26): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}(Object(Illuminate\Http\Request))
+#12 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Laravel\Sanctum\Http\Middleware\EnsureFrontendRequestsAreStateful->{closure:Laravel\Sanctum\Http\Middleware\EnsureFrontendRequestsAreStateful::handle():25}(Object(Illuminate\Http\Request))
+#13 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline->{closure:Illuminate\Pipeline\Pipeline::prepareDestination():178}(Object(Illuminate\Http\Request))
+#14 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\sanctum\src\Http\Middleware\EnsureFrontendRequestsAreStateful.php(25): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#15 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Laravel\Sanctum\Http\Middleware\EnsureFrontendRequestsAreStateful->handle(Object(Illuminate\Http\Request), Object(Closure))
+#16 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}(Object(Illuminate\Http\Request))
+#17 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(821): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#18 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(800): Illuminate\Routing\Router->runRouteWithinStack(Object(Illuminate\Routing\Route), Object(Illuminate\Http\Request))
+#19 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(764): Illuminate\Routing\Router->runRoute(Object(Illuminate\Http\Request), Object(Illuminate\Routing\Route))
+#20 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Routing\Router.php(753): Illuminate\Routing\Router->dispatchToRoute(Object(Illuminate\Http\Request))
+#21 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(200): Illuminate\Routing\Router->dispatch(Object(Illuminate\Http\Request))
+#22 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(180): Illuminate\Foundation\Http\Kernel->{closure:Illuminate\Foundation\Http\Kernel::dispatchToRouter():197}(Object(Illuminate\Http\Request))
+#23 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->{closure:Illuminate\Pipeline\Pipeline::prepareDestination():178}(Object(Illuminate\Http\Request))
+#24 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull.php(31): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#25 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull->handle(Object(Illuminate\Http\Request), Object(Closure))
+#26 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TransformsRequest.php(21): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}(Object(Illuminate\Http\Request))
+#27 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\TrimStrings.php(51): Illuminate\Foundation\Http\Middleware\TransformsRequest->handle(Object(Illuminate\Http\Request), Object(Closure))
+#28 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\TrimStrings->handle(Object(Illuminate\Http\Request), Object(Closure))
+#29 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePostSize.php(27): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}(Object(Illuminate\Http\Request))
+#30 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePostSize->handle(Object(Illuminate\Http\Request), Object(Closure))
+#31 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance.php(109): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}(Object(Illuminate\Http\Request))
+#32 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance->handle(Object(Illuminate\Http\Request), Object(Closure))
+#33 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\HandleCors.php(74): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}(Object(Illuminate\Http\Request))
+#34 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\HandleCors->handle(Object(Illuminate\Http\Request), Object(Closure))
+#35 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\TrustProxies.php(58): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}(Object(Illuminate\Http\Request))
+#36 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\TrustProxies->handle(Object(Illuminate\Http\Request), Object(Closure))
+#37 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks.php(22): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}(Object(Illuminate\Http\Request))
+#38 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Foundation\Http\Middleware\InvokeDeferredCallbacks->handle(Object(Illuminate\Http\Request), Object(Closure))
+#39 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Http\Middleware\ValidatePathEncoding.php(28): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}(Object(Illuminate\Http\Request))
+#40 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(219): Illuminate\Http\Middleware\ValidatePathEncoding->handle(Object(Illuminate\Http\Request), Object(Closure))
+#41 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Pipeline\Pipeline.php(137): Illuminate\Pipeline\Pipeline->{closure:{closure:Illuminate\Pipeline\Pipeline::carry():194}:195}(Object(Illuminate\Http\Request))
+#42 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(175): Illuminate\Pipeline\Pipeline->then(Object(Closure))
+#43 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Foundation\Http\Kernel.php(144): Illuminate\Foundation\Http\Kernel->sendRequestThroughRouter(Object(Illuminate\Http\Request))
+#44 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(607): Illuminate\Foundation\Http\Kernel->handle(Object(Illuminate\Http\Request))
+#45 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(573): Illuminate\Foundation\Testing\TestCase->call('GET', '/api/v1/roles', Array, Array, Array, Array, '[]')
+#46 E:\Web Design\laravel\eltiam-mvp-backend\vendor\laravel\framework\src\Illuminate\Foundation\Testing\Concerns\MakesHttpRequests.php(381): Illuminate\Foundation\Testing\TestCase->json('GET', '/api/v1/roles', Array, Array, 0)
+#47 E:\Web Design\laravel\eltiam-mvp-backend\tests\Feature\Domains\IdentityAccess\RoleTest.php(15): Illuminate\Foundation\Testing\TestCase->getJson('/api/v1/roles')
+#48 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Factories\TestCaseMethodFactory.php(177): P\Tests\Feature\Domains\IdentityAccess\RoleTest->{closure:E:\Web Design\laravel\eltiam-mvp-backend\tests\Feature\Domains\IdentityAccess\RoleTest.php:12}()
+#49 [internal function]: P\Tests\Feature\Domains\IdentityAccess\RoleTest->{closure:Pest\Factories\TestCaseMethodFactory::getClosure():167}()
+#50 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Concerns\Testable.php(576): call_user_func_array(Object(Closure), Array)
+#51 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Support\ExceptionTrace.php(26): P\Tests\Feature\Domains\IdentityAccess\RoleTest->{closure:Pest\Concerns\Testable::__callClosure():576}()
+#52 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Concerns\Testable.php(576): Pest\Support\ExceptionTrace::ensure(Object(Closure))
+#53 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Concerns\Testable.php(403): P\Tests\Feature\Domains\IdentityAccess\RoleTest->__callClosure(Object(Closure), Array)
+#54 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Factories\TestCaseFactory.php(175) : eval()'d code(17): P\Tests\Feature\Domains\IdentityAccess\RoleTest->__runTest(Object(Closure))
+#55 E:\Web Design\laravel\eltiam-mvp-backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(1310): P\Tests\Feature\Domains\IdentityAccess\RoleTest->__pest_evaluable_it_lists_roles_for_authorized_users()
+#56 E:\Web Design\laravel\eltiam-mvp-backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(1344): PHPUnit\Framework\TestCase->invokeTestMethod('__pest_evaluabl...', Array)
+#57 E:\Web Design\laravel\eltiam-mvp-backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(520): PHPUnit\Framework\TestCase->runTest()
+#58 E:\Web Design\laravel\eltiam-mvp-backend\vendor\phpunit\phpunit\src\Framework\TestRunner\TestRunner.php(99): PHPUnit\Framework\TestCase->runBare()
+#59 E:\Web Design\laravel\eltiam-mvp-backend\vendor\phpunit\phpunit\src\Framework\TestCase.php(360): PHPUnit\Framework\TestRunner->run(Object(P\Tests\Feature\Domains\IdentityAccess\RoleTest))
+#60 E:\Web Design\laravel\eltiam-mvp-backend\vendor\phpunit\phpunit\src\Framework\TestSuite.php(374): PHPUnit\Framework\TestCase->run()
+#61 E:\Web Design\laravel\eltiam-mvp-backend\vendor\phpunit\phpunit\src\TextUI\TestRunner.php(64): PHPUnit\Framework\TestSuite->run()
+#62 E:\Web Design\laravel\eltiam-mvp-backend\vendor\phpunit\phpunit\src\TextUI\Application.php(229): PHPUnit\TextUI\TestRunner->run(Object(PHPUnit\TextUI\Configuration\Configuration), Object(PHPUnit\Runner\ResultCache\DefaultResultCache), Object(PHPUnit\Framework\TestSuite))
+#63 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\src\Kernel.php(117): PHPUnit\TextUI\Application->run(Array)
+#64 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\bin\pest(207): Pest\Kernel->handle(Array, Array)
+#65 E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\bin\pest(215): {closure:E:\Web Design\laravel\eltiam-mvp-backend\vendor\pestphp\pest\bin\pest:21}()
+#66 {main}
+
+----------------------------------------------------------------------------------
+
+Call to undefined method App\Domains\IdentityAccess\Http\Controllers\RoleController::authorize()[39;22m
+
+  at [32mtests\Feature\Domains\IdentityAccess\RoleTest.php[39m:[32m18[39m
+     14??? 
+     15???     $response = $this->getJson('/api/v1/roles');
+     16??? 
+     17???     $response
+  ???  18???         ->assertOk()
+     19???         ->assertJsonPath('success', true)
+     20???         ->assertJsonStructure(['data', 'meta']);
+     21??? });
+     22???
+
+
+  [90mTests:[39m    [31;1m1 failed[39;22m[90m (1 assertions)[39m
+  [90mDuration:[39m [39m0.58s[39m
+
